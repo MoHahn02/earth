@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:10:54Z",
+  "generatedAt": "2026-12-01T02:33:36Z",
   "source": "launch-db",
   "timezone": "Europe/Berlin",
   "week": {
@@ -8,9 +8,9 @@
     "delta": -8
   },
   "month": {
-    "current": 26,
-    "previous": 21,
-    "delta": 5
+    "current": 0,
+    "previous": 26,
+    "delta": -26
   },
   "year": {
     "current": 278,
