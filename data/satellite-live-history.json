@@ -1,21 +1,9 @@
 {
-  "generatedAt": "2026-12-04T18:20:34Z",
+  "generatedAt": "2026-12-05T01:13:05Z",
   "source": "celestrak-active-tle",
   "cadenceHours": 2,
   "windowDays": 90,
   "samples": [
-    {
-      "timestamp": "2026-09-05T18:22:54Z",
-      "liveCount": 16032
-    },
-    {
-      "timestamp": "2026-09-05T20:35:25Z",
-      "liveCount": 16032
-    },
-    {
-      "timestamp": "2026-09-05T23:58:47Z",
-      "liveCount": 16032
-    },
     {
       "timestamp": "2026-09-06T04:23:03Z",
       "liveCount": 16032
@@ -1623,6 +1611,10 @@
     {
       "timestamp": "2026-12-04T18:20:34Z",
       "liveCount": 15801
+    },
+    {
+      "timestamp": "2026-12-05T01:13:05Z",
+      "liveCount": 15800
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "lastFeedRefreshAt": "2026-12-04T18:20:34Z",
-  "lastCheckRunAt": "2026-12-04T18:20:34Z",
-  "lastSatelliteRefreshAt": "2026-12-04T18:20:34Z",
+  "lastFeedRefreshAt": "2026-12-05T01:13:05Z",
+  "lastCheckRunAt": "2026-12-05T01:13:05Z",
+  "lastSatelliteRefreshAt": "2026-12-05T01:13:05Z",
   "pendingChecks": [
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
@@ -18,13 +18,13 @@
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "phase": "preflight",
-      "dueAt": "2026-12-06T15:39:00Z",
+      "dueAt": "2026-12-07T15:35:00Z",
       "overdue": false
     },
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
       "phase": "postflight",
-      "dueAt": "2026-12-06T16:24:00Z",
+      "dueAt": "2026-12-07T16:20:00Z",
       "overdue": false
     },
     {
@@ -395,7 +395,7 @@
     }
   ],
   "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-04T18:20:34Z",
+  "lastIssOemRefreshAt": "2026-12-05T01:13:05Z",
   "lastSatelliteProfileRefreshAt": "2026-12-04T18:20:34Z",
   "lastEarthObservationRefreshAt": "2026-12-04T18:20:34Z"
 }
