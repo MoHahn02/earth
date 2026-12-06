@@ -1,7 +1,7 @@
 {
-  "lastFeedRefreshAt": "2026-12-05T18:09:10Z",
-  "lastCheckRunAt": "2026-12-06T00:02:57Z",
-  "lastSatelliteRefreshAt": "2026-12-06T00:02:57Z",
+  "lastFeedRefreshAt": "2026-12-06T07:21:45Z",
+  "lastCheckRunAt": "2026-12-06T07:21:45Z",
+  "lastSatelliteRefreshAt": "2026-12-06T07:21:45Z",
   "pendingChecks": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -382,10 +382,8 @@
       "overdue": false
     }
   ],
-  "lastErrors": [
-    "feed refresh failed: HTTP Error 502: Bad Gateway"
-  ],
-  "lastIssOemRefreshAt": "2026-12-06T00:02:57Z",
+  "lastErrors": [],
+  "lastIssOemRefreshAt": "2026-12-06T07:21:45Z",
   "lastSatelliteProfileRefreshAt": "2026-12-06T00:02:57Z",
   "lastEarthObservationRefreshAt": "2026-12-06T00:02:57Z"
 }
