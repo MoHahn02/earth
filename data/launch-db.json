@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:13:05Z",
+  "generatedAt": "2026-12-06T00:02:57Z",
   "source": "launch-worker:observed-db",
   "launches": [
     {
@@ -1439,7 +1439,7 @@
     {
       "id": "5591cfa3-6336-41ab-a37a-7c57aa28ab5f",
       "name": "Falcon 9 Block 5 | NROL-132",
-      "net": "2026-12-05T19:48:00Z",
+      "net": "2026-12-05T21:00:00Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -1449,25 +1449,26 @@
       "mission": "NROL-132",
       "missionDescription": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
       "orbit": "Low Earth Orbit",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "status": "success",
+      "outcome": "success",
+      "statusName": "Launch Successful",
+      "statusAbbrev": "Success",
+      "statusDescription": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "sourceUrl": "https://www.spacex.com/launches/nrol132",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5591cfa3-6336-41ab-a37a-7c57aa28ab5f/",
-      "updatedAt": "2026-12-05T01:13:05Z",
+      "updatedAt": "2026-12-06T00:02:57Z",
       "firstSeenAt": "2026-11-24T01:39:04Z",
-      "livestreamUrl": "https://www.youtube.com/watch?v=ojZZHkUU55g",
+      "livestreamUrl": "https://www.youtube.com/watch?v=z-838WHey7A",
       "previousNets": [
         "2026-12-02T20:30:00Z",
         "2026-12-03T20:16:00Z",
-        "2026-12-04T20:02:00Z"
+        "2026-12-04T20:02:00Z",
+        "2026-12-05T19:48:00Z"
       ],
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "preflightStatus": "",
-      "postflightStatus": ""
+      "preflightCheckedAt": "2026-12-06T00:02:57Z",
+      "postflightCheckedAt": "2026-12-06T00:02:57Z",
+      "preflightStatus": "missed",
+      "postflightStatus": "success"
     },
     {
       "id": "8bf5f61e-a7e1-41e6-aede-7b87e4beebab",
