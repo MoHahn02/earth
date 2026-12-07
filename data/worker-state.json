@@ -1,7 +1,7 @@
 {
-  "lastFeedRefreshAt": "2026-12-07T04:03:36Z",
-  "lastCheckRunAt": "2026-12-07T04:03:36Z",
-  "lastSatelliteRefreshAt": "2026-12-07T04:03:36Z",
+  "lastFeedRefreshAt": "2026-12-07T15:06:26Z",
+  "lastCheckRunAt": "2026-12-07T15:06:26Z",
+  "lastSatelliteRefreshAt": "2026-12-07T15:06:26Z",
   "pendingChecks": [
     {
       "id": "b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c",
@@ -28,18 +28,6 @@
       "overdue": false
     },
     {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "phase": "preflight",
-      "dueAt": "2026-12-10T06:45:00Z",
-      "overdue": false
-    },
-    {
-      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
-      "phase": "postflight",
-      "dueAt": "2026-12-10T07:30:00Z",
-      "overdue": false
-    },
-    {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "phase": "preflight",
       "dueAt": "2026-12-10T13:46:00Z",
@@ -52,6 +40,18 @@
       "overdue": false
     },
     {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "phase": "preflight",
+      "dueAt": "2026-12-11T02:55:00Z",
+      "overdue": false
+    },
+    {
+      "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
+      "phase": "postflight",
+      "dueAt": "2026-12-11T03:40:00Z",
+      "overdue": false
+    },
+    {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "phase": "preflight",
       "dueAt": "2026-12-13T00:05:00Z",
@@ -61,6 +61,18 @@
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "phase": "postflight",
       "dueAt": "2026-12-13T00:50:00Z",
+      "overdue": false
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "phase": "preflight",
+      "dueAt": "2026-12-14T07:10:00Z",
+      "overdue": false
+    },
+    {
+      "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
+      "phase": "postflight",
+      "dueAt": "2026-12-14T07:55:00Z",
       "overdue": false
     },
     {
@@ -383,7 +395,7 @@
     }
   ],
   "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-07T04:03:36Z",
+  "lastIssOemRefreshAt": "2026-12-07T15:06:26Z",
   "lastSatelliteProfileRefreshAt": "2026-12-07T04:03:36Z",
   "lastEarthObservationRefreshAt": "2026-12-07T04:03:36Z"
 }
