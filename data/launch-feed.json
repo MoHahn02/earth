@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T04:33:19Z",
+  "generatedAt": "2026-12-10T16:13:46Z",
   "source": "launch-worker:launch/upcoming",
-  "nextRefreshAfter": "2026-12-10T05:33:19Z",
+  "nextRefreshAfter": "2026-12-10T17:13:46Z",
   "launches": [
     {
       "id": "269aaac7-1875-4fd8-88df-dadfdea16c50",
@@ -14,7 +14,7 @@
       "latitude": 40.960482,
       "longitude": 100.298059,
       "mission": "Yaogan 56-22 to 27",
-      "missionDescription": "6 Chinese military \u201cremote sensing\u201d satellite of unknown purposes.",
+      "missionDescription": "6 Chinese military “remote sensing” satellite of unknown purposes.",
       "orbit": "Low Earth Orbit",
       "status": "success",
       "outcome": "success",
@@ -28,34 +28,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/",
-      "updatedAt": "2026-12-10T04:33:19Z"
-    },
-    {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "name": "Falcon 9 Block 5 | NROL-53",
-      "net": "2026-12-10T14:00:00Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "padLocation": "Vandenberg SFB, CA, USA",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "mission": "NROL-53",
-      "missionDescription": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
-      "orbit": "Unknown",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "https://x.com/i/broadcasts/2kEKJMMMkmNnPq",
-      "sourceUrl": "https://www.spacex.com/launches/nrol53",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -82,7 +55,34 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/4fa7ff46-0475-41a1-ab4b-3eeea7386f54/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
+    },
+    {
+      "id": "a2987e9d-6996-4d39-a386-4de61b3f122d",
+      "name": "Angara 1.2 | Kosmos (Unknown Payload)",
+      "net": "2026-12-11T06:00:00Z",
+      "provider": "Russian Space Forces",
+      "rocket": "Angara 1.2",
+      "pad": "35/1",
+      "padLocation": "Plesetsk Cosmodrome, Russian Federation",
+      "latitude": 62.927319,
+      "longitude": 40.574897,
+      "mission": "Kosmos (Unknown Payload)",
+      "missionDescription": "Classified satellite(s) for the Russian military.",
+      "orbit": "Sun-Synchronous Orbit",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/a2987e9d-6996-4d39-a386-4de61b3f122d/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/a2987e9d-6996-4d39-a386-4de61b3f122d/",
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
@@ -109,12 +109,39 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/548df42c-ae26-4cc9-921a-f0042941911a/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
+    },
+    {
+      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
+      "name": "Falcon 9 Block 5 | NROL-53",
+      "net": "2026-12-11T14:00:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "padLocation": "Vandenberg SFB, CA, USA",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "mission": "NROL-53",
+      "missionDescription": "Classified payload for the National Reconnaissance Office. It is suspected to be a next-generation radar imaging satellite based on the launch azimuth that shows it being launched to a retrograde orbit.",
+      "orbit": "Unknown",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "https://www.youtube.com/watch?v=M0POdCgWevQ",
+      "sourceUrl": "https://www.spacex.com/launches/nrol53",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/8fca9e92-5fe8-405e-8713-a4c9ccff9c95/",
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "204d06d4-dc38-4551-9f8b-129db30504c5",
       "name": "Falcon 9 Block 5 | USSF-321",
-      "net": "2026-12-13T00:20:00Z",
+      "net": "2026-12-14T00:11:00Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -122,7 +149,7 @@
       "latitude": 34.632,
       "longitude": -120.611,
       "mission": "USSF-321",
-      "missionDescription": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force\u2019s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
+      "missionDescription": "A classified mission for the United States Space Force, possibly with a batch of Starshield satellites for the SB-AMTI program.\r\n\r\nThe Space Based Airborne Target Indicator Program (SB-AMTI) aims to enhance the Space Force’s capabilities to the Joint Force through the establishment of a persistent, global capability to sense and track airborne targets from space, complementing military airborne platforms that have increasing difficulties to track moving targets as adversaries develop increasingly sophisticated anti-access/area-denial (A2/AD) systems. These Low Earth orbit satellites will satisfy the requirement for a layered, highly resilient tracking architecture.",
       "orbit": "Polar Orbit",
       "status": "go",
       "outcome": "",
@@ -133,10 +160,10 @@
       "postflightStatus": "",
       "preflightCheckedAt": null,
       "postflightCheckedAt": null,
-      "livestreamUrl": "https://x.com/i/broadcasts/2OdEeKlkKOygBk",
+      "livestreamUrl": "https://www.youtube.com/watch?v=UBjU6bTe1iw",
       "sourceUrl": "https://www.spacex.com/launches/ussf321",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/204d06d4-dc38-4551-9f8b-129db30504c5/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "5ce59e3a-c343-430f-ae4e-e608ba536754",
@@ -163,7 +190,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5ce59e3a-c343-430f-ae4e-e608ba536754/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "04522dea-1450-48f5-bc9d-2d7f1e637f9b",
@@ -176,7 +203,7 @@
       "latitude": 37.833262,
       "longitude": -75.488235,
       "mission": "Blizzard",
-      "missionDescription": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
+      "missionDescription": "Sub-orbital launch under Rocket Lab’s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
       "orbit": "Suborbital",
       "status": "go",
       "outcome": "",
@@ -190,7 +217,34 @@
       "livestreamUrl": "",
       "sourceUrl": "https://investors.rocketlabusa.com/news/news-details/2023/Rocket-Lab-Signs-Deal-with-Leidos-to-Launch-Four-HASTE-Missions/default.aspx",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
+    },
+    {
+      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
+      "name": "Kinetica 1 | Unknown Payload",
+      "net": "2026-12-15T03:15:00Z",
+      "provider": "CAS Space",
+      "rocket": "Kinetica 1",
+      "pad": "Yellow Sea (launch location 6)",
+      "padLocation": "Haiyang Oriental Spaceport",
+      "latitude": 35.15,
+      "longitude": 120.766667,
+      "mission": "Unknown Payload",
+      "missionDescription": "Details TBD.",
+      "orbit": "Unknown",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "05ffd064-8ad7-417e-a36c-905f046c602f",
@@ -203,7 +257,7 @@
       "latitude": 34.632,
       "longitude": -120.611,
       "mission": "USSF-xxx (\"R-8\")",
-      "missionDescription": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency\u2019s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "missionDescription": "Note: USSF official designation is TBD.\r\n\r\nA classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency’s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "orbit": "Low Earth Orbit",
       "status": "delayed",
       "outcome": "delayed",
@@ -217,34 +271,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
-      "updatedAt": "2026-12-10T04:33:19Z"
-    },
-    {
-      "id": "987c220c-0e1f-41ed-95b4-5980efa8e907",
-      "name": "Smart Dragon 3 | Unknown Payload",
-      "net": "2026-12-17T02:00:00Z",
-      "provider": "China Rocket Co. Ltd.",
-      "rocket": "Smart Dragon 3",
-      "pad": "Rizhao offshore launch location",
-      "padLocation": "Haiyang Oriental Spaceport",
-      "latitude": 35.391667,
-      "longitude": 119.598667,
-      "mission": "Unknown Payload",
-      "missionDescription": "Details TBD.",
-      "orbit": "Unknown",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Confirmed",
-      "statusAbbrev": "TBC",
-      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/987c220c-0e1f-41ed-95b4-5980efa8e907/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -271,34 +298,7 @@
       "livestreamUrl": "",
       "sourceUrl": "http://www.arianespace.com/press-release/arianespace-and-eumetsat-announce-signature-of-a-launch-contract-for-the-first-metop-sg-satellites/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-10T04:33:19Z"
-    },
-    {
-      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
-      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
-      "net": "2026-12-18T21:14:00Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "padLocation": "Vandenberg SFB, CA, USA",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "mission": "Starlink Group 15-21",
-      "missionDescription": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
-      "orbit": "Low Earth Orbit",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
-      "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -325,7 +325,34 @@
       "livestreamUrl": "https://x.com/i/broadcasts/2LPQLRpKyvnjvj",
       "sourceUrl": "https://www.spacex.com/launches/lf-04",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
+    },
+    {
+      "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
+      "name": "Falcon 9 Block 5 | Starlink Group 15-21",
+      "net": "2026-12-19T16:35:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "padLocation": "Vandenberg SFB, CA, USA",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "mission": "Starlink Group 15-21",
+      "missionDescription": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
+      "orbit": "Low Earth Orbit",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "https://x.com/i/broadcasts/2dKrPqEaKJeVlP",
+      "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -352,12 +379,12 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
       "name": "Falcon 9 Block 5 | Starlink Group 15-19",
-      "net": "2026-12-21T20:30:00Z",
+      "net": "2026-12-22T00:00:00Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
       "pad": "Space Launch Complex 4E",
@@ -367,11 +394,11 @@
       "mission": "Starlink Group 15-19",
       "missionDescription": "A batch of 27 satellites for the Starlink mega-constellation - SpaceX's project for space-based Internet communication system.",
       "orbit": "Low Earth Orbit",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Determined",
+      "statusAbbrev": "TBD",
+      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "preflightStatus": "",
       "postflightStatus": "",
       "preflightCheckedAt": null,
@@ -379,7 +406,7 @@
       "livestreamUrl": "https://x.com/i/broadcasts/2LPlgaVYRjNkQa",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -406,7 +433,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "e61d353c-db55-4a57-8184-0fab187231e6",
@@ -433,7 +460,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/e61d353c-db55-4a57-8184-0fab187231e6/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/e61d353c-db55-4a57-8184-0fab187231e6/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -460,7 +487,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -487,7 +514,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -514,7 +541,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -541,7 +568,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "dca8749f-1552-485a-8061-f1ad79055b8d",
@@ -568,7 +595,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "a9ee8337-127d-4f17-9e3a-a07999f80099",
@@ -595,7 +622,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     },
     {
       "id": "4541ce85-0e38-42ac-a9a0-20474bb5f2cd",
@@ -622,34 +649,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
-      "updatedAt": "2026-12-10T04:33:19Z"
-    },
-    {
-      "id": "c5783e2b-d458-4b99-9936-4043c236190b",
-      "name": "Falcon 9 Block 5 | SDA Tranche 1 Transport Layer F",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "padLocation": "Vandenberg SFB, CA, USA",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "mission": "SDA Tranche 1 Transport Layer F",
-      "missionDescription": "Tranche 1 Transport Layer F is one of six missions by the United States Space Force Space Development Agency (SDA) for the Proliferated Warfighter Space Architecture (PWSA) Tranche 1 Transport Layer constellation, which will provide assured, resilient, low-latency military data and connectivity worldwide to the full range of warfighter platforms from Low Earth Orbit satellites.\r\n\r\nThe constellation will be interconnected with Optical Inter-Satellite Links (OISLs) which have significantly increased performance over existing radio frequency crosslinks. It is expected to operate over Ka band, have stereo coverage and be dynamically networked for simpler hand-offs, greater bandwidth and fault tolerance.",
-      "orbit": "Polar Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Determined",
-      "statusAbbrev": "TBD",
-      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "updatedAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-10T16:13:46Z"
     }
   ]
 }
