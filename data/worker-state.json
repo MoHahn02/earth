@@ -1,19 +1,19 @@
 {
   "lastFeedRefreshAt": "2026-12-10T04:33:19Z",
-  "lastCheckRunAt": "2026-12-10T04:33:19Z",
-  "lastSatelliteRefreshAt": "2026-12-10T04:33:19Z",
+  "lastCheckRunAt": "2026-12-10T20:09:57Z",
+  "lastSatelliteRefreshAt": "2026-12-10T20:09:57Z",
   "pendingChecks": [
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "phase": "preflight",
       "dueAt": "2026-12-10T13:45:00Z",
-      "overdue": false
+      "overdue": true
     },
     {
       "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
       "phase": "postflight",
       "dueAt": "2026-12-10T14:30:00Z",
-      "overdue": false
+      "overdue": true
     },
     {
       "id": "4fa7ff46-0475-41a1-ab4b-3eeea7386f54",
@@ -430,8 +430,11 @@
       "overdue": false
     }
   ],
-  "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-10T04:33:19Z",
-  "lastSatelliteProfileRefreshAt": "2026-12-09T13:31:12Z",
-  "lastEarthObservationRefreshAt": "2026-12-09T13:31:12Z"
+  "lastErrors": [
+    "feed refresh failed: The read operation timed out",
+    "postflight check failed for 8fca9e92-5fe8-405e-8713-a4c9ccff9c95: The read operation timed out"
+  ],
+  "lastIssOemRefreshAt": "2026-12-10T20:09:57Z",
+  "lastSatelliteProfileRefreshAt": "2026-12-10T20:09:57Z",
+  "lastEarthObservationRefreshAt": "2026-12-10T20:09:57Z"
 }
