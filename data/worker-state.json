@@ -1,30 +1,18 @@
 {
-  "lastFeedRefreshAt": "2026-12-11T10:14:35Z",
-  "lastCheckRunAt": "2026-12-11T10:14:35Z",
-  "lastSatelliteRefreshAt": "2026-12-10T20:09:57Z",
+  "lastFeedRefreshAt": "2026-12-12T03:27:57Z",
+  "lastCheckRunAt": "2026-12-12T03:27:57Z",
+  "lastSatelliteRefreshAt": "2026-12-12T03:27:57Z",
   "pendingChecks": [
     {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "phase": "preflight",
-      "dueAt": "2026-12-11T13:45:00Z",
-      "overdue": false
-    },
-    {
-      "id": "8fca9e92-5fe8-405e-8713-a4c9ccff9c95",
-      "phase": "postflight",
-      "dueAt": "2026-12-11T14:30:00Z",
-      "overdue": false
-    },
-    {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "phase": "preflight",
-      "dueAt": "2026-12-12T12:30:00Z",
+      "dueAt": "2026-12-13T12:00:00Z",
       "overdue": false
     },
     {
       "id": "548df42c-ae26-4cc9-921a-f0042941911a",
       "phase": "postflight",
-      "dueAt": "2026-12-12T13:15:00Z",
+      "dueAt": "2026-12-13T12:45:00Z",
       "overdue": false
     },
     {
@@ -418,10 +406,8 @@
       "overdue": false
     }
   ],
-  "lastErrors": [
-    "satellite refresh failed: HTTP Error 503: Service Unavailable"
-  ],
-  "lastIssOemRefreshAt": "2026-12-11T10:14:35Z",
-  "lastSatelliteProfileRefreshAt": "2026-12-10T20:09:57Z",
-  "lastEarthObservationRefreshAt": "2026-12-10T20:09:57Z"
+  "lastErrors": [],
+  "lastIssOemRefreshAt": "2026-12-12T03:27:57Z",
+  "lastSatelliteProfileRefreshAt": "2026-12-12T03:27:57Z",
+  "lastEarthObservationRefreshAt": "2026-12-12T03:27:57Z"
 }
