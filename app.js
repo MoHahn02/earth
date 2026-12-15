@@ -2819,7 +2819,7 @@ import { createSkyView } from './js/sky-view.js?v=live-sky-7';
 
     function syncCameraPanMode() {
         if (!state.controls) return;
-        state.controls.enablePan = !state.freeCameraMode && !shouldLockPanToEarth();
+        state.controls.enablePan = !state.freeCameraMode && !state.followMoon && !shouldLockPanToEarth();
     }
 
     function shouldKeepMobileEarthFocus() {
@@ -6739,7 +6739,9 @@ import { createSkyView } from './js/sky-view.js?v=live-sky-7';
 
     function onControlStart() {
         if (state.freeCameraMode) return;
-        if (state.followSatelliteId) {
+        if (state.followSatelliteId || state.followMoon) {
+            // A wheel or pinch emits the same start event as a drag.
+            // Keep the selected body when orbiting or zooming around it.
             state.userNavigatingCamera = false;
             return;
         }
@@ -7522,8 +7524,10 @@ import { createSkyView } from './js/sky-view.js?v=live-sky-7';
             } else if (!state.userNavigatingCamera && state.followObserver) {
                 const observerWorld = getObserverWorldPosition();
                 if (observerWorld) state.controls.target.lerp(observerWorld, 0.12);
-            } else if (!state.userNavigatingCamera && state.followMoon) {
-                state.controls.target.lerp(state.moonMesh.position, 0.1);
+            } else if (state.followMoon) {
+                const moonShift = state.moonMesh.position.clone().sub(state.controls.target);
+                state.controls.target.copy(state.moonMesh.position);
+                state.camera.position.add(moonShift);
             } else if (!state.userNavigatingCamera && state.followOrion && state.artemisReplayEnabled) {
                 state.controls.target.lerp(state.orionMarker.position, 0.08);
             } else if (!state.userNavigatingCamera && shouldKeepMobileEarthFocus()) {
