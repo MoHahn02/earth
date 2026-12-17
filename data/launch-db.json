@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T15:41:51Z",
+  "generatedAt": "2026-12-17T20:01:14Z",
   "source": "launch-worker:observed-db",
   "launches": [
     {
@@ -396,7 +396,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2d0472b9-463d-49c8-afb1-7925e49a3368/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-05-21T04:43:17Z",
       "previousNets": [
         "2026-06-30T00:00:00Z",
@@ -427,7 +427,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dca8749f-1552-485a-8061-f1ad79055b8d/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-05-22T12:09:28Z",
       "previousNets": [
         "2026-06-30T00:00:00Z",
@@ -489,7 +489,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/4541ce85-0e38-42ac-a9a0-20474bb5f2cd/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-05-25T16:23:44Z",
       "previousNets": [
         "2026-06-30T00:00:00Z",
@@ -520,7 +520,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c5783e2b-d458-4b99-9936-4043c236190b/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-05-31T15:56:19Z",
       "previousNets": [
         "2026-06-30T00:00:00Z",
@@ -812,7 +812,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/e61d353c-db55-4a57-8184-0fab187231e6/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/e61d353c-db55-4a57-8184-0fab187231e6/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-11-08T02:23:54Z"
     },
     {
@@ -896,7 +896,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-11-25T23:28:35Z"
     },
     {
@@ -949,7 +949,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/a9ee8337-127d-4f17-9e3a-a07999f80099/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-11-28T01:26:29Z"
     },
     {
@@ -1057,7 +1057,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/4c78e865-8f03-4f47-a081-b507da270d19/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/4c78e865-8f03-4f47-a081-b507da270d19/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-01T19:53:26Z"
     },
     {
@@ -1100,7 +1100,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://investors.rocketlabusa.com/news/news-details/2023/Rocket-Lab-Signs-Deal-with-Leidos-to-Launch-Four-HASTE-Missions/default.aspx",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0196fba7-dd6c-4ba0-bf71-e1460930ffde/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-15T08:04:58Z"
     },
     {
@@ -1170,6 +1170,74 @@
       "firstSeenAt": "2026-12-17T08:56:43Z"
     },
     {
+      "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
+      "name": "Long March 12 | SatNet LEO Group TBD?",
+      "net": "2026-12-28T20:00:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 12",
+      "pad": "Commercial LC-2",
+      "padLocation": "Wenchang Space Launch Site, People's Republic of China",
+      "latitude": 19.59755,
+      "longitude": 110.936481,
+      "mission": "SatNet LEO Group TBD?",
+      "missionDescription": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
+      "updatedAt": "2026-12-17T20:01:14Z",
+      "firstSeenAt": "2026-12-17T20:01:14Z"
+    },
+    {
+      "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
+      "name": "Long March 4B | Unknown Payload",
+      "net": "2026-12-26T10:00:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 4B",
+      "pad": "Launch Area 94 (SLS-2 / 603)",
+      "padLocation": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "latitude": 40.960482,
+      "longitude": 100.298059,
+      "mission": "Unknown Payload",
+      "missionDescription": "Details TBD.",
+      "orbit": "Unknown",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
+      "updatedAt": "2026-12-17T20:01:14Z",
+      "firstSeenAt": "2026-12-17T20:01:14Z"
+    },
+    {
+      "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
+      "name": "Long March 2C | Unknown Payload",
+      "net": "2026-12-24T14:25:00Z",
+      "provider": "China Aerospace Science and Technology Corporation",
+      "rocket": "Long March 2C",
+      "pad": "Launch Complex 3 (LC-3/LA-1)",
+      "padLocation": "Xichang Satellite Launch Center, People's Republic of China",
+      "latitude": 28.247059,
+      "longitude": 102.029008,
+      "mission": "Unknown Payload",
+      "missionDescription": "Details TBD.",
+      "orbit": "Unknown",
+      "status": "go",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
+      "updatedAt": "2026-12-17T20:01:14Z",
+      "firstSeenAt": "2026-12-17T20:01:14Z"
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "name": "Vega-C | IRIDE 1",
       "net": "2026-12-23T09:44:25Z",
@@ -1189,7 +1257,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-11-23T14:07:22Z",
       "previousNets": [
         "2026-12-31T00:00:00Z",
@@ -1221,7 +1289,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-09T01:28:24Z",
       "previousNets": [
         "2026-12-21T20:30:00Z"
@@ -1230,6 +1298,28 @@
       "postflightCheckedAt": null,
       "preflightStatus": "",
       "postflightStatus": ""
+    },
+    {
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "name": "Kuaizhou 11 | Unknown Payload",
+      "net": "2026-12-21T18:35:00Z",
+      "provider": "ExPace",
+      "rocket": "Kuaizhou 11",
+      "pad": "Launch Area 95A",
+      "padLocation": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "latitude": 40.969117,
+      "longitude": 100.343333,
+      "mission": "Unknown Payload",
+      "missionDescription": "Details TBD.",
+      "orbit": "Unknown",
+      "status": "go",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
+      "updatedAt": "2026-12-17T20:01:14Z",
+      "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -1251,7 +1341,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-04-30T15:18:38Z",
       "previousNets": [
         "2026-06-25T00:00:00Z",
@@ -1269,7 +1359,7 @@
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
       "name": "Long March 8A | SatNet LEO Group TBD?",
-      "net": "2026-12-20T23:00:00Z",
+      "net": "2026-12-21T00:40:00Z",
       "provider": "China Aerospace Science and Technology Corporation",
       "rocket": "Long March 8A",
       "pad": "Commercial LC-1",
@@ -1279,15 +1369,22 @@
       "mission": "SatNet LEO Group TBD?",
       "missionDescription": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
       "orbit": "Low Earth Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Confirmed",
-      "statusAbbrev": "TBC",
-      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-17T15:41:51Z",
-      "firstSeenAt": "2026-12-10T04:33:19Z"
+      "updatedAt": "2026-12-17T20:01:14Z",
+      "firstSeenAt": "2026-12-10T04:33:19Z",
+      "previousNets": [
+        "2026-12-20T23:00:00Z"
+      ],
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "preflightStatus": "",
+      "postflightStatus": ""
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -1309,7 +1406,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/starship-flight-16",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-04T09:35:12Z",
       "previousNets": [
         "2026-12-31T00:00:00Z"
@@ -1340,7 +1437,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-10-19T20:10:12Z",
       "outcome": "",
       "previousNets": [
@@ -1378,7 +1475,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/lf-04",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-11-24T21:30:34Z",
       "livestreamUrl": "https://www.youtube.com/watch?v=XjiPXy16CPo",
       "previousNets": [
@@ -1408,7 +1505,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-14T10:50:07Z"
     },
     {
@@ -1431,7 +1528,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-09-19T08:50:56Z",
       "previousNets": [
         "2026-11-30T00:00:00Z",
@@ -1464,7 +1561,7 @@
       "statusDescription": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "sourceUrl": "https://www.spacex.com/launches/ussf491",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/05ffd064-8ad7-417e-a36c-905f046c602f/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-08T04:18:20Z",
       "previousNets": [
         "2026-12-16T02:35:00Z",
@@ -1494,7 +1591,7 @@
       "statusDescription": "Launch in Flight",
       "sourceUrl": "https://investors.rocketlabusa.com/news/news-details/2023/Rocket-Lab-Signs-Deal-with-Leidos-to-Launch-Four-HASTE-Missions/default.aspx",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
-      "updatedAt": "2026-12-17T15:41:51Z",
+      "updatedAt": "2026-12-17T20:01:14Z",
       "firstSeenAt": "2026-12-02T15:57:43Z",
       "mission": "Blizzard",
       "missionDescription": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
@@ -1506,7 +1603,7 @@
         "2026-12-16T17:30:00Z"
       ],
       "preflightCheckedAt": "2026-12-16T22:30:46Z",
-      "postflightCheckedAt": "2026-12-17T15:41:51Z",
+      "postflightCheckedAt": "2026-12-17T20:01:14Z",
       "preflightStatus": "missed",
       "postflightStatus": "live",
       "livestreamUrl": "https://www.youtube.com/watch?v=DjVaK7Lg6vU"
