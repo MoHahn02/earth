@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T08:53:08Z",
+  "generatedAt": "2026-12-18T15:37:47Z",
   "source": "launch-worker:observed-db",
   "launches": [
     {
@@ -127,6 +127,29 @@
       "postflightStatus": "delayed"
     },
     {
+      "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-05)",
+      "net": "2027-01-31T00:00:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Unknown Pad",
+      "padLocation": "Cape Canaveral SFS, FL, USA",
+      "latitude": 28.458,
+      "longitude": -80.528,
+      "mission": "Amazon Leo (LF-05)",
+      "missionDescription": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Determined",
+      "statusAbbrev": "TBD",
+      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-12-18T15:37:47Z"
+    },
+    {
       "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
       "name": "Electron | Aspera",
       "net": "2027-01-29T00:00:00Z",
@@ -146,7 +169,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
-      "updatedAt": "2026-08-14T23:47:49Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-06-24T12:08:06Z",
       "previousNets": [
         "2026-08-15T00:00:00Z"
@@ -154,6 +177,112 @@
       "preflightCheckedAt": "2026-08-14T23:47:49Z",
       "postflightCheckedAt": null,
       "preflightStatus": "delayed",
+      "postflightStatus": ""
+    },
+    {
+      "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
+      "name": "KAIROS | JSDF SDA Demonstration satellite",
+      "net": "2027-01-22T06:00:00Z",
+      "provider": "Space One",
+      "rocket": "Kii-based Advanced & Instant ROcket System",
+      "pad": "Space One Launch Pad",
+      "padLocation": "Spaceport Kii, Japan",
+      "latitude": 33.544224,
+      "longitude": 135.889502,
+      "mission": "JSDF SDA Demonstration satellite",
+      "missionDescription": "Demonstration satellite for Space Domain Awareness (SDA) observations of objects in low and high Earth orbits for the Japanese Ministry of Defense.",
+      "orbit": "Sun-Synchronous Orbit",
+      "status": "go",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-12-18T15:37:47Z"
+    },
+    {
+      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
+      "name": "Atlas V N22 | Starliner-1",
+      "net": "2027-01-19T19:35:00Z",
+      "provider": "United Launch Alliance",
+      "rocket": "Atlas V N22",
+      "pad": "Space Launch Complex 41",
+      "padLocation": "Cape Canaveral SFS, FL, USA",
+      "latitude": 28.58341025,
+      "longitude": -80.58303644,
+      "mission": "Starliner-1",
+      "missionDescription": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/5/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-09-28T20:36:42Z",
+      "previousNets": [
+        "2026-12-31T00:00:00Z"
+      ],
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "preflightStatus": "",
+      "postflightStatus": ""
+    },
+    {
+      "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
+      "name": "H3-30 | IGS Optical Time Diversification 1",
+      "net": "2027-01-10T23:00:00Z",
+      "provider": "Mitsubishi Heavy Industries",
+      "rocket": "H3-30",
+      "pad": "Yoshinobu Launch Complex LP-2",
+      "padLocation": "Tanegashima Space Center, Japan",
+      "latitude": 30.400938,
+      "longitude": 130.97564,
+      "mission": "IGS Optical Time Diversification 1",
+      "missionDescription": "The IGS Optical Time Diversification 1 is a Japanese optical reconnaissance satellite. The satellite is operated by the Cabinet Satellite Information Center. The satellite serves both Japan's national defense and civil natural disaster monitoring.\r\n\r\nThe Time Diversification series include reconnaissance satellites in medium inclination LEO to improve revisiting time for specific locations.",
+      "orbit": "Low Earth Orbit",
+      "status": "go",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-12-18T15:37:47Z"
+    },
+    {
+      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
+      "name": "Falcon 9 Block 5 | NROL-195",
+      "net": "2027-01-03T08:50:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "padLocation": "Vandenberg SFB, CA, USA",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "mission": "NROL-195",
+      "missionDescription": "Seventeenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-10-20T13:02:27Z",
+      "previousNets": [
+        "2026-11-05T22:34:00Z",
+        "2026-11-30T00:00:00Z",
+        "2026-12-31T00:00:00Z"
+      ],
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "preflightStatus": "",
       "postflightStatus": ""
     },
     {
@@ -352,29 +481,6 @@
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/71ed4649-8d71-42e8-8548-d42ffa2c5a6e/",
       "updatedAt": "2026-11-30T12:10:54Z",
       "firstSeenAt": "2026-09-25T12:19:56Z"
-    },
-    {
-      "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
-      "name": "Atlas V N22 | Starliner-1",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "United Launch Alliance",
-      "rocket": "Atlas V N22",
-      "pad": "Space Launch Complex 41",
-      "padLocation": "Cape Canaveral SFS, FL, USA",
-      "latitude": 28.58341025,
-      "longitude": -80.58303644,
-      "mission": "Starliner-1",
-      "missionDescription": "Starliner-1 is the first operational flight of a Starliner spacecraft to the International Space Station as part of NASA's Commercial Crew Program. Due to problems with the Starliner spacecraft's RCS attitude control system during the Crew Flight Test mission in 2024, this mission has been re-scoped to not carry a crew by NASA. It will instead deliver necessary cargo to the orbital laboratory and allow in-flight validation of the system upgrades implemented following the Crew Flight Test mission.",
-      "orbit": "Low Earth Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Determined",
-      "statusAbbrev": "TBD",
-      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/17/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
-      "updatedAt": "2026-10-06T20:56:38Z",
-      "firstSeenAt": "2026-09-28T20:36:42Z"
     },
     {
       "id": "2d0472b9-463d-49c8-afb1-7925e49a3368",
@@ -750,7 +856,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
-      "updatedAt": "2026-10-31T01:52:36Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-08-05T01:09:34Z",
       "previousNets": [
         "2026-08-31T00:00:00Z",
@@ -816,37 +922,6 @@
       "firstSeenAt": "2026-11-08T02:23:54Z"
     },
     {
-      "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
-      "name": "Falcon 9 Block 5 | NROL-195",
-      "net": "2026-12-31T00:00:00Z",
-      "provider": "SpaceX",
-      "rocket": "Falcon 9 Block 5",
-      "pad": "Space Launch Complex 4E",
-      "padLocation": "Vandenberg SFB, CA, USA",
-      "latitude": 34.632,
-      "longitude": -120.611,
-      "mission": "NROL-195",
-      "missionDescription": "Sixteenth batch of satellites for a reconnaissance satellite constellation built by SpaceX and Northrop Grumman for the National Reconnaissance Office to provide imaging and other reconnaissance capabilities.",
-      "orbit": "Low Earth Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Determined",
-      "statusAbbrev": "TBD",
-      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-11T10:14:35Z",
-      "firstSeenAt": "2026-10-20T13:02:27Z",
-      "previousNets": [
-        "2026-11-05T22:34:00Z",
-        "2026-11-30T00:00:00Z"
-      ],
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "preflightStatus": "",
-      "postflightStatus": ""
-    },
-    {
       "id": "dfac5ab7-7017-454f-b6cf-eeed277a97b5",
       "name": "LVM-3 | Gaganyaan-1",
       "net": "2026-12-31T00:00:00Z",
@@ -896,7 +971,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-11-25T23:28:35Z"
     },
     {
@@ -971,7 +1046,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
-      "updatedAt": "2026-11-30T02:29:22Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-04-19T13:07:28Z",
       "outcome": "delayed",
       "previousNets": [
@@ -1170,6 +1245,41 @@
       "firstSeenAt": "2026-12-17T08:56:43Z"
     },
     {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-31T00:00:00Z",
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "pad": "Ariane Launch Area 4",
+      "padLocation": "Guiana Space Centre, French Guiana",
+      "latitude": 5.256319,
+      "longitude": -52.786838,
+      "mission": "Metop-SG B1",
+      "missionDescription": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "orbit": "Sun-Synchronous Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Determined",
+      "statusAbbrev": "TBD",
+      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+      "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-09-19T08:50:56Z",
+      "previousNets": [
+        "2026-11-30T00:00:00Z",
+        "2026-12-31T00:00:00Z",
+        "2026-12-17T00:00:00Z",
+        "2026-12-18T00:36:00Z",
+        "2026-12-19T00:37:05Z"
+      ],
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "livestreamUrl": "https://www.youtube.com/watch?v=hVEwA7QldlU"
+    },
+    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "name": "Long March 12 | SatNet LEO Group TBD?",
       "net": "2026-12-28T20:00:00Z",
@@ -1189,8 +1299,31 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
+    },
+    {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "net": "2026-12-28T01:48:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "padLocation": "Vandenberg SFB, CA, USA",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "mission": "USSF-xxx (\"R-9\")",
+      "missionDescription": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency\u2019s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "updatedAt": "2026-12-18T15:37:47Z",
+      "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -1212,7 +1345,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-18T08:53:08Z"
     },
     {
@@ -1235,7 +1368,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1257,7 +1390,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1280,7 +1413,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-11-23T14:07:22Z",
       "previousNets": [
         "2026-12-31T00:00:00Z",
@@ -1312,7 +1445,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-09T01:28:24Z",
       "previousNets": [
         "2026-12-21T20:30:00Z"
@@ -1342,7 +1475,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-04-30T15:18:38Z",
       "previousNets": [
         "2026-06-25T00:00:00Z",
@@ -1377,7 +1510,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1400,7 +1533,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-10T04:33:19Z",
       "previousNets": [
         "2026-12-20T23:00:00Z"
@@ -1430,7 +1563,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/starship-flight-16",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-04T09:35:12Z",
       "previousNets": [
         "2026-12-31T00:00:00Z"
@@ -1461,7 +1594,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-10-19T20:10:12Z",
       "outcome": "",
       "previousNets": [
@@ -1500,7 +1633,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/lf-04",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-11-24T21:30:34Z",
       "livestreamUrl": "https://www.youtube.com/watch?v=XjiPXy16CPo",
       "previousNets": [
@@ -1510,40 +1643,6 @@
       "postflightCheckedAt": null,
       "preflightStatus": "",
       "postflightStatus": ""
-    },
-    {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-19T00:37:05Z",
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
-      "pad": "Ariane Launch Area 4",
-      "padLocation": "Guiana Space Centre, French Guiana",
-      "latitude": 5.256319,
-      "longitude": -52.786838,
-      "mission": "Metop-SG B1",
-      "missionDescription": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "orbit": "Sun-Synchronous Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Confirmed",
-      "statusAbbrev": "TBC",
-      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
-      "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-18T08:53:08Z",
-      "firstSeenAt": "2026-09-19T08:50:56Z",
-      "previousNets": [
-        "2026-11-30T00:00:00Z",
-        "2026-12-31T00:00:00Z",
-        "2026-12-17T00:00:00Z",
-        "2026-12-18T00:36:00Z"
-      ],
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "livestreamUrl": "https://www.youtube.com/watch?v=hVEwA7QldlU"
     },
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -1564,7 +1663,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-14T10:50:07Z"
     },
     {
@@ -1617,7 +1716,7 @@
       "statusDescription": "Launch in Flight",
       "sourceUrl": "https://investors.rocketlabusa.com/news/news-details/2023/Rocket-Lab-Signs-Deal-with-Leidos-to-Launch-Four-HASTE-Missions/default.aspx",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/04522dea-1450-48f5-bc9d-2d7f1e637f9b/",
-      "updatedAt": "2026-12-18T08:53:08Z",
+      "updatedAt": "2026-12-18T15:37:47Z",
       "firstSeenAt": "2026-12-02T15:57:43Z",
       "mission": "Blizzard",
       "missionDescription": "Sub-orbital launch under Rocket Lab\u2019s Hypersonic Accelerator Suborbital Test Electron (HASTE) program, details TBD.",
@@ -1629,7 +1728,7 @@
         "2026-12-16T17:30:00Z"
       ],
       "preflightCheckedAt": "2026-12-16T22:30:46Z",
-      "postflightCheckedAt": "2026-12-18T08:53:08Z",
+      "postflightCheckedAt": "2026-12-18T15:37:47Z",
       "preflightStatus": "missed",
       "postflightStatus": "live",
       "livestreamUrl": "https://www.youtube.com/watch?v=DjVaK7Lg6vU"
