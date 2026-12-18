@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T20:03:21Z",
+  "generatedAt": "2026-12-18T23:38:23Z",
   "source": "launch-worker:launch/upcoming",
-  "nextRefreshAfter": "2026-12-18T21:03:21Z",
+  "nextRefreshAfter": "2026-12-19T00:38:23Z",
   "launches": [
     {
       "id": "71b49ac5-941f-4804-9943-e9346877914a",
@@ -28,7 +28,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/71b49ac5-941f-4804-9943-e9346877914a/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
@@ -55,7 +55,34 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=XjiPXy16CPo",
       "sourceUrl": "https://www.spacex.com/launches/lf-04",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
+    },
+    {
+      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
+      "name": "Ariane 62 | Metop-SG B1",
+      "net": "2026-12-20T00:36:00Z",
+      "provider": "Arianespace",
+      "rocket": "Ariane 62",
+      "pad": "Ariane Launch Area 4",
+      "padLocation": "Guiana Space Centre, French Guiana",
+      "latitude": 5.256319,
+      "longitude": -52.786838,
+      "mission": "Metop-SG B1",
+      "missionDescription": "Second of EUMETSAT's second generation of Metop weather satellites.",
+      "orbit": "Sun-Synchronous Orbit",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
+      "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -82,7 +109,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
@@ -109,7 +136,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=xf5Wf5uXIdI",
       "sourceUrl": "https://www.spacex.com/launches/starship-flight-16",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
@@ -136,7 +163,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
@@ -163,34 +190,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-      "updatedAt": "2026-12-18T20:03:21Z"
-    },
-    {
-      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
-      "name": "Electron | LOXSAT 1",
-      "net": "2026-12-22T01:45:00Z",
-      "provider": "Rocket Lab",
-      "rocket": "Electron",
-      "pad": "Unknown Pad",
-      "padLocation": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-      "latitude": -39.260881,
-      "longitude": 177.865826,
-      "mission": "LOXSAT 1",
-      "missionDescription": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
-      "orbit": "Low Earth Orbit",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
@@ -217,7 +217,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -244,7 +244,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -271,7 +271,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -298,7 +298,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -325,11 +325,11 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "name": "Falcon 9 Block 5 | USSF-xxx (\"R-9\")",
+      "name": "Falcon 9 Block 5 | USSF-494",
       "net": "2026-12-28T01:48:00Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
@@ -337,22 +337,22 @@
       "padLocation": "Vandenberg SFB, CA, USA",
       "latitude": 34.632,
       "longitude": -120.611,
-      "mission": "USSF-xxx (\"R-9\")",
+      "mission": "USSF-494",
       "missionDescription": "A classified mission for the United States Space Force, with a batch of Starshield satellites for the SDN Backbone program.\r\n\r\nThe Space Data Network Backbone (SDN Backbone) is a proliferated LEO satellite constellation which functions as an integrated communication network, providing robust, resilient, high-capacity, and low-latency data transport for the Joint Force. The SDN Backbone works alongside the Space Development Agency\u2019s (SDA) Transport Layer and will be responsible for high throughput, low latency data backhaul. Together, these systems will form a unified and open architecture to provide critical data transport for current and future Department of War missions.",
       "orbit": "Low Earth Orbit",
-      "status": "delayed",
-      "outcome": "delayed",
-      "statusName": "To Be Confirmed",
-      "statusAbbrev": "TBC",
-      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "status": "go",
+      "outcome": "",
+      "statusName": "Go for Launch",
+      "statusAbbrev": "Go",
+      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "preflightStatus": "",
       "postflightStatus": "",
       "preflightCheckedAt": null,
       "postflightCheckedAt": null,
-      "livestreamUrl": "",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
+      "livestreamUrl": "https://x.com/i/broadcasts/2VNzaXJAnLvKld",
+      "sourceUrl": "https://www.spacex.com/launches/ussf494",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -379,21 +379,21 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
-      "id": "22e117bf-041c-49d5-9d09-7b180036e143",
-      "name": "Ariane 62 | Metop-SG B1",
+      "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
+      "name": "Electron | LOXSAT 1",
       "net": "2026-12-31T00:00:00Z",
-      "provider": "Arianespace",
-      "rocket": "Ariane 62",
-      "pad": "Ariane Launch Area 4",
-      "padLocation": "Guiana Space Centre, French Guiana",
-      "latitude": 5.256319,
-      "longitude": -52.786838,
-      "mission": "Metop-SG B1",
-      "missionDescription": "Second of EUMETSAT's second generation of Metop weather satellites.",
-      "orbit": "Sun-Synchronous Orbit",
+      "provider": "Rocket Lab",
+      "rocket": "Electron",
+      "pad": "Unknown Pad",
+      "padLocation": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
+      "latitude": -39.260881,
+      "longitude": 177.865826,
+      "mission": "LOXSAT 1",
+      "missionDescription": "LOXSAT 1 is a demonstration satellite of a complete cryogenic oxygen fluid management system in orbit, developed by Eta Space and sponsored by NASA's Tipping Point program.\r\n\r\nThe system will be integrated on a Rocket Lab Photon-LEO satellite bus and collect critical cryogenic fluid management data in orbit for 9 months, demonstrating capabilities of in-space cryogenic storage and transferal. Eta Space plans to use technology developed for this mission to develop a truly commercial depot intended to serve multiple customers in the future.",
+      "orbit": "Low Earth Orbit",
       "status": "delayed",
       "outcome": "delayed",
       "statusName": "To Be Determined",
@@ -403,10 +403,10 @@
       "postflightStatus": "",
       "preflightCheckedAt": null,
       "postflightCheckedAt": null,
-      "livestreamUrl": "https://www.youtube.com/watch?v=hVEwA7QldlU",
-      "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "livestreamUrl": "",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -433,7 +433,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -460,7 +460,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "9e27a1ed-e81a-4918-b32b-0380cf3a9f8f",
@@ -487,7 +487,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -514,7 +514,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -541,7 +541,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -568,7 +568,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/5/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -595,7 +595,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
@@ -622,7 +622,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     },
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -649,7 +649,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-      "updatedAt": "2026-12-18T20:03:21Z"
+      "updatedAt": "2026-12-18T23:38:23Z"
     }
   ]
 }
