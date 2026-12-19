@@ -1,6 +1,6 @@
 {
-  "lastFeedRefreshAt": "2026-12-18T23:38:23Z",
-  "lastCheckRunAt": "2026-12-18T23:38:23Z",
+  "lastFeedRefreshAt": "2026-12-19T02:40:23Z",
+  "lastCheckRunAt": "2026-12-19T02:40:23Z",
   "lastSatelliteRefreshAt": "2026-12-18T23:38:23Z",
   "pendingChecks": [
     {
@@ -502,8 +502,10 @@
       "overdue": false
     }
   ],
-  "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-18T23:38:23Z",
+  "lastErrors": [
+    "satellite refresh failed: <urlopen error timed out>"
+  ],
+  "lastIssOemRefreshAt": "2026-12-19T02:40:23Z",
   "lastSatelliteProfileRefreshAt": "2026-12-18T15:37:47Z",
   "lastEarthObservationRefreshAt": "2026-12-18T15:37:47Z"
 }
