@@ -1,18 +1,18 @@
 {
-  "lastFeedRefreshAt": "2026-12-19T02:40:23Z",
-  "lastCheckRunAt": "2026-12-19T02:40:23Z",
+  "lastFeedRefreshAt": "2026-12-19T08:41:02Z",
+  "lastCheckRunAt": "2026-12-19T08:41:02Z",
   "lastSatelliteRefreshAt": "2026-12-18T23:38:23Z",
   "pendingChecks": [
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "phase": "preflight",
-      "dueAt": "2026-12-19T08:38:00Z",
+      "dueAt": "2026-12-19T10:37:00Z",
       "overdue": false
     },
     {
       "id": "9b9db235-8ffb-4569-b09b-0e852ad231a0",
       "phase": "postflight",
-      "dueAt": "2026-12-19T09:23:00Z",
+      "dueAt": "2026-12-19T11:22:00Z",
       "overdue": false
     },
     {
@@ -503,9 +503,9 @@
     }
   ],
   "lastErrors": [
-    "satellite refresh failed: <urlopen error timed out>"
+    "satellite refresh failed: The read operation timed out"
   ],
-  "lastIssOemRefreshAt": "2026-12-19T02:40:23Z",
+  "lastIssOemRefreshAt": "2026-12-19T08:41:02Z",
   "lastSatelliteProfileRefreshAt": "2026-12-18T15:37:47Z",
   "lastEarthObservationRefreshAt": "2026-12-18T15:37:47Z"
 }
