@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T14:44:02Z",
+  "generatedAt": "2026-12-19T18:54:45Z",
   "source": "launch-worker:observed-db",
   "launches": [
     {
@@ -132,10 +132,10 @@
       "net": "2027-01-31T00:00:00Z",
       "provider": "SpaceX",
       "rocket": "Falcon 9 Block 5",
-      "pad": "Unknown Pad",
+      "pad": "Space Launch Complex 40",
       "padLocation": "Cape Canaveral SFS, FL, USA",
-      "latitude": 28.458,
-      "longitude": -80.528,
+      "latitude": 28.56194122,
+      "longitude": -80.57735736,
       "mission": "Amazon Leo (LF-05)",
       "missionDescription": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
       "orbit": "Low Earth Orbit",
@@ -146,8 +146,31 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
+    },
+    {
+      "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
+      "name": "Falcon 9 Block 5 | Amazon Leo (LF-06)",
+      "net": "2027-01-31T00:00:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 40",
+      "padLocation": "Cape Canaveral SFS, FL, USA",
+      "latitude": 28.56194122,
+      "longitude": -80.57735736,
+      "mission": "Amazon Leo (LF-06)",
+      "missionDescription": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Determined",
+      "statusAbbrev": "TBD",
+      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/602dd99f-c8da-43cb-b984-424ce57a50de/",
+      "updatedAt": "2026-12-19T18:54:45Z",
+      "firstSeenAt": "2026-12-19T18:54:45Z"
     },
     {
       "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
@@ -169,7 +192,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-06-24T12:08:06Z",
       "previousNets": [
         "2026-08-15T00:00:00Z"
@@ -198,7 +221,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
@@ -221,7 +244,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/5/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-09-28T20:36:42Z",
       "previousNets": [
         "2026-12-31T00:00:00Z"
@@ -250,7 +273,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
@@ -273,7 +296,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-10-20T13:02:27Z",
       "previousNets": [
         "2026-11-05T22:34:00Z",
@@ -856,7 +879,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-08-05T01:09:34Z",
       "previousNets": [
         "2026-08-31T00:00:00Z",
@@ -971,7 +994,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-11-25T23:28:35Z"
     },
     {
@@ -1046,7 +1069,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9e27a1ed-e81a-4918-b32b-0380cf3a9f8f/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-04-19T13:07:28Z",
       "outcome": "delayed",
       "previousNets": [
@@ -1264,7 +1287,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-04-30T15:18:38Z",
       "previousNets": [
         "2026-06-25T00:00:00Z",
@@ -1301,7 +1324,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1324,7 +1347,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/ussf494",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-18T15:37:47Z",
       "livestreamUrl": "https://x.com/i/broadcasts/2VNzaXJAnLvKld"
     },
@@ -1348,7 +1371,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-18T08:53:08Z"
     },
     {
@@ -1371,7 +1394,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-17T20:01:14Z",
       "previousNets": [
         "2026-12-26T10:00:00Z"
@@ -1400,7 +1423,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1423,7 +1446,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-09T01:28:24Z",
       "previousNets": [
         "2026-12-21T20:30:00Z",
@@ -1454,7 +1477,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-11-23T14:07:22Z",
       "previousNets": [
         "2026-12-31T00:00:00Z",
@@ -1485,7 +1508,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-17T20:01:14Z"
     },
     {
@@ -1508,7 +1531,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-10T04:33:19Z",
       "previousNets": [
         "2026-12-20T23:00:00Z"
@@ -1538,7 +1561,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/starship-flight-16",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-12-04T09:35:12Z",
       "previousNets": [
         "2026-12-31T00:00:00Z"
@@ -1569,7 +1592,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-10-19T20:10:12Z",
       "outcome": "",
       "previousNets": [
@@ -1608,7 +1631,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-09-19T08:50:56Z",
       "previousNets": [
         "2026-11-30T00:00:00Z",
@@ -1636,14 +1659,14 @@
       "mission": "Amazon Leo (LF-04)",
       "missionDescription": "Amazon Leo, formerly known as Project Kuiper, is a mega constellation of satellites in Low Earth Orbit designed to offer broadband internet access managed by Kuiper Systems LLC, a subsidiary of Amazon. This constellation is planned to be composed of 3,276 satellites. The satellites are projected to be placed in 98 orbital planes in three orbital layers, one at 590 km, 610 km and 630 km altitude.\r\n\r\nThis launch will carry 24 satellites to orbit.",
       "orbit": "Low Earth Orbit",
-      "status": "live",
-      "outcome": "",
-      "statusName": "Launch in Flight",
-      "statusAbbrev": "In Flight",
-      "statusDescription": "The launch vehicle has lifted off from the launchpad.",
+      "status": "success",
+      "outcome": "success",
+      "statusName": "Launch Successful",
+      "statusAbbrev": "Success",
+      "statusDescription": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "sourceUrl": "https://www.spacex.com/launches/lf-04",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/9b9db235-8ffb-4569-b09b-0e852ad231a0/",
-      "updatedAt": "2026-12-19T14:44:02Z",
+      "updatedAt": "2026-12-19T18:54:45Z",
       "firstSeenAt": "2026-11-24T21:30:34Z",
       "livestreamUrl": "https://www.youtube.com/watch?v=8aPGY741lMg",
       "previousNets": [
