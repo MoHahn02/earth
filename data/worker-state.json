@@ -1,7 +1,7 @@
 {
-  "lastFeedRefreshAt": "2026-12-22T01:45:30Z",
-  "lastCheckRunAt": "2026-12-22T01:45:30Z",
-  "lastSatelliteRefreshAt": "2026-12-22T01:45:30Z",
+  "lastFeedRefreshAt": "2026-12-22T08:00:49Z",
+  "lastCheckRunAt": "2026-12-22T08:00:49Z",
+  "lastSatelliteRefreshAt": "2026-12-22T08:00:49Z",
   "pendingChecks": [
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
@@ -52,6 +52,18 @@
       "overdue": false
     },
     {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "phase": "preflight",
+      "dueAt": "2026-12-26T05:00:00Z",
+      "overdue": false
+    },
+    {
+      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
+      "phase": "postflight",
+      "dueAt": "2026-12-26T05:45:00Z",
+      "overdue": false
+    },
+    {
       "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
       "phase": "preflight",
       "dueAt": "2026-12-26T09:29:25Z",
@@ -78,13 +90,13 @@
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "phase": "preflight",
-      "dueAt": "2026-12-26T23:45:00Z",
+      "dueAt": "2026-12-27T00:35:00Z",
       "overdue": false
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
       "phase": "postflight",
-      "dueAt": "2026-12-27T00:30:00Z",
+      "dueAt": "2026-12-27T01:20:00Z",
       "overdue": false
     },
     {
@@ -161,12 +173,6 @@
     },
     {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-      "phase": "preflight",
-      "dueAt": "2026-12-30T23:45:00Z",
-      "overdue": false
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "phase": "preflight",
       "dueAt": "2026-12-30T23:45:00Z",
       "overdue": false
@@ -287,12 +293,6 @@
     },
     {
       "id": "4ca86de3-2ff8-4fd3-a22c-35b7fc618610",
-      "phase": "postflight",
-      "dueAt": "2026-12-31T00:30:00Z",
-      "overdue": false
-    },
-    {
-      "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
       "phase": "postflight",
       "dueAt": "2026-12-31T00:30:00Z",
       "overdue": false
@@ -503,7 +503,7 @@
     }
   ],
   "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-22T01:45:30Z",
+  "lastIssOemRefreshAt": "2026-12-22T08:00:49Z",
   "lastSatelliteProfileRefreshAt": "2026-12-22T01:45:30Z",
   "lastEarthObservationRefreshAt": "2026-12-22T01:45:30Z"
 }
