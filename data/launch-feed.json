@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-21T19:27:16Z",
+  "generatedAt": "2026-12-22T01:45:30Z",
   "source": "launch-worker:launch/upcoming",
-  "nextRefreshAfter": "2026-12-21T20:27:16Z",
+  "nextRefreshAfter": "2026-12-22T02:45:30Z",
   "launches": [
     {
-      "id": "b6d8c3ba-e676-4366-b3fe-5769486a91ce",
-      "name": "Long March 8A | SatNet LEO Group 32",
-      "net": "2026-12-21T00:46:00Z",
-      "provider": "China Aerospace Science and Technology Corporation",
-      "rocket": "Long March 8A",
-      "pad": "Commercial LC-1",
-      "padLocation": "Wenchang Space Launch Site, People's Republic of China",
-      "latitude": 19.597275,
-      "longitude": 110.930753,
-      "mission": "SatNet LEO Group 32",
-      "missionDescription": "A batch of 9 Low Earth Orbit communication satellites for the Chinese state owned SatNet constellation operated by the China Satellite Network Group.\r\n\r\nThe constellation will eventually consists of 13000 satellites.",
+      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
+      "name": "Kuaizhou 1A | CentiSpace-1 Group 07-01 & 02",
+      "net": "2026-12-21T18:37:00Z",
+      "provider": "ExPace",
+      "rocket": "Kuaizhou 1A",
+      "pad": "Launch Area 95A",
+      "padLocation": "Jiuquan Satellite Launch Center, People's Republic of China",
+      "latitude": 40.969117,
+      "longitude": 100.343333,
+      "mission": "CentiSpace-1 Group 07-01 & 02",
+      "missionDescription": "2 Chinese commercial small satellites by Beijing-based company Future Navigation for providing GNSS augmentation signals services from LEO. They are part of a planned 160 satellites constellation.",
       "orbit": "Low Earth Orbit",
       "status": "success",
       "outcome": "success",
@@ -25,42 +25,15 @@
       "postflightStatus": "",
       "preflightCheckedAt": null,
       "postflightCheckedAt": null,
-      "livestreamUrl": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
-      "sourceUrl": "https://www.youtube.com/watch?v=uTAbVj1D3vQ",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/b6d8c3ba-e676-4366-b3fe-5769486a91ce/",
-      "updatedAt": "2026-12-21T19:27:16Z"
-    },
-    {
-      "id": "ee7f3050-0123-4b3b-a7c7-514a9745f8fb",
-      "name": "Kuaizhou 11 | Unknown Payload",
-      "net": "2026-12-21T18:35:00Z",
-      "provider": "ExPace",
-      "rocket": "Kuaizhou 11",
-      "pad": "Launch Area 95A",
-      "padLocation": "Jiuquan Satellite Launch Center, People's Republic of China",
-      "latitude": 40.969117,
-      "longitude": 100.343333,
-      "mission": "Unknown Payload",
-      "missionDescription": "Details TBD.",
-      "orbit": "Unknown",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/ee7f3050-0123-4b3b-a7c7-514a9745f8fb/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "82873f6f-dc68-46bd-a3cb-456a3871ed27",
       "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
-      "net": "2026-12-21T21:10:35Z",
+      "net": "2026-12-21T21:13:57Z",
       "provider": "SpaceX",
       "rocket": "Starship V3",
       "pad": "Orbital Launch Pad 2",
@@ -70,11 +43,11 @@
       "mission": "Starlink Group 31-3 (Starship Flight 16)",
       "missionDescription": "16th test flight of the two-stage Starship launch vehicle and 5th flight of Starship V3. 3rd Starship flight to deploy Starlink satellites (Starlink Group 31-3) into Low Earth Orbit. Both the booster and the ship are planned to be returned to their launch site at Pad 2 of Starbase by catching.\r\n\r\nThe ship is expected to fly at an altitude approximately 275 km above Earth and complete approximately 14 orbits around the planet for more than 22 hours, with the ship expected to attempt returning back to Starbase, Texas on its launch pad by pad arms catching.\r\n\r\nThe booster\u2019s primary objective on Flight 16 will be executing a successful launch, ascent, stage separation, boostback burn, and return to the launch site for catch. This will potentially become the 1st ever orbital launch vehicle to fully recover all hardware stages.\r\n\r\nStarship will deliver 24 Starlink V3 satellites to orbit, which aim to greatly expand the network's capacity and user speeds. Each Starlink V3 satellite will add 1 Tbps of capacity to the constellation. 3 of the satellites have been modified with a suite of cameras to scan Starship\u2019s heatshield and transmit imagery down to operators.",
       "orbit": "Low Earth Orbit",
-      "status": "go",
+      "status": "live",
       "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
+      "statusName": "Launch in Flight",
+      "statusAbbrev": "In Flight",
+      "statusDescription": "Launch in Flight",
       "preflightStatus": "",
       "postflightStatus": "",
       "preflightCheckedAt": null,
@@ -82,12 +55,12 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sZ1Q-9AcoAs",
       "sourceUrl": "https://www.spacex.com/launches/starship-flight-16",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82873f6f-dc68-46bd-a3cb-456a3871ed27/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "22e117bf-041c-49d5-9d09-7b180036e143",
       "name": "Ariane 62 | Metop-SG B1",
-      "net": "2026-12-22T00:36:00Z",
+      "net": "2026-12-23T00:36:00Z",
       "provider": "Arianespace",
       "rocket": "Ariane 62",
       "pad": "Ariane Launch Area 4",
@@ -109,7 +82,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=mBuMJ2oDjbQ",
       "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "599ba2df-7483-4b2f-a083-2b5ddc06e069",
@@ -136,34 +109,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://rocketlabcorp.com/missions/launches/loxsat/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/599ba2df-7483-4b2f-a083-2b5ddc06e069/",
-      "updatedAt": "2026-12-21T19:27:16Z"
-    },
-    {
-      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
-      "name": "Vega-C | IRIDE 1",
-      "net": "2026-12-23T09:44:25Z",
-      "provider": "Avio S.p.A",
-      "rocket": "Vega-C",
-      "pad": "Ariane Launch Area 1 (ELV)",
-      "padLocation": "Guiana Space Centre, French Guiana",
-      "latitude": 5.236,
-      "longitude": -52.775,
-      "mission": "IRIDE 1",
-      "missionDescription": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
-      "orbit": "Low Earth Orbit",
-      "status": "go",
-      "outcome": "",
-      "statusName": "Go for Launch",
-      "statusAbbrev": "Go",
-      "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "preflightStatus": "",
-      "postflightStatus": "",
-      "preflightCheckedAt": null,
-      "postflightCheckedAt": null,
-      "livestreamUrl": "",
-      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "3cdb9dee-b5cb-406c-bbd1-06a219930fb7",
@@ -190,7 +136,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "113d7d42-1e9d-4431-87a7-ccdf61580f4e",
@@ -217,7 +163,34 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
+    },
+    {
+      "id": "912a8aee-8fc2-47b4-81a5-040fa0e0a36f",
+      "name": "Vega-C | IRIDE 1",
+      "net": "2026-12-26T09:44:25Z",
+      "provider": "Avio S.p.A",
+      "rocket": "Vega-C",
+      "pad": "Ariane Launch Area 1 (ELV)",
+      "padLocation": "Guiana Space Centre, French Guiana",
+      "latitude": 5.236,
+      "longitude": -52.775,
+      "mission": "IRIDE 1",
+      "missionDescription": "First dedicated launch for the European Space Agency's IRIDE Earth observation constellation, with six Nimbus SAR satellites onboard.",
+      "orbit": "Low Earth Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Confirmed",
+      "statusAbbrev": "TBC",
+      "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "517a5db1-26e7-499c-9b1b-67a81d88e7bd",
@@ -244,7 +217,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "fa12ae06-9a43-447b-836b-977e5a3fdc97",
@@ -271,7 +244,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
@@ -298,7 +271,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=V8VS5QP2HAQ",
       "sourceUrl": "https://www.spacex.com/launches/ussf494",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
@@ -325,7 +298,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "935c53f8-218c-425f-9644-6d083e9aa2fc",
@@ -352,7 +325,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=sS0NXLyR0k4",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "5aa3575e-f3ff-48ec-969f-e7e4c669f866",
@@ -379,7 +352,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "dc570565-4dcf-4ab9-8174-bf88efef477f",
@@ -406,7 +379,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/dc570565-4dcf-4ab9-8174-bf88efef477f/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49",
@@ -433,7 +406,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "21561fba-dc41-41b3-9d18-e13339fc3396",
@@ -460,7 +433,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "07e945c1-2ec6-4d29-a500-1afbe920440f",
@@ -487,7 +460,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/5/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "7149bbf6-bf27-4115-bb19-8c7c7b93fad9",
@@ -514,7 +487,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
@@ -541,7 +514,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "c277ebf9-3ce3-49d6-b212-2f350a2b89ee",
@@ -568,7 +541,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "602dd99f-c8da-43cb-b984-424ce57a50de",
@@ -595,7 +568,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/602dd99f-c8da-43cb-b984-424ce57a50de/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "de3d5d91-f115-4a86-b923-203a91a08735",
@@ -622,7 +595,7 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/32/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/de3d5d91-f115-4a86-b923-203a91a08735/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
     },
     {
       "id": "542a51bb-2351-48b9-98c5-9db130fb4c29",
@@ -649,7 +622,34 @@
       "livestreamUrl": "",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/",
-      "updatedAt": "2026-12-21T19:27:16Z"
+      "updatedAt": "2026-12-22T01:45:30Z"
+    },
+    {
+      "id": "5276b922-e440-466b-9b19-5851a2d67e75",
+      "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer F",
+      "net": "2027-01-31T00:00:00Z",
+      "provider": "SpaceX",
+      "rocket": "Falcon 9 Block 5",
+      "pad": "Space Launch Complex 4E",
+      "padLocation": "Vandenberg SFB, CA, USA",
+      "latitude": 34.632,
+      "longitude": -120.611,
+      "mission": "SDA Tranche 2 Transport Layer F",
+      "missionDescription": "Classified mission launched by the Space Development Agency (SDA) for Tranche 2 Transport Layer.",
+      "orbit": "Polar Orbit",
+      "status": "delayed",
+      "outcome": "delayed",
+      "statusName": "To Be Determined",
+      "statusAbbrev": "TBD",
+      "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
+      "preflightStatus": "",
+      "postflightStatus": "",
+      "preflightCheckedAt": null,
+      "postflightCheckedAt": null,
+      "livestreamUrl": "",
+      "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
+      "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
+      "updatedAt": "2026-12-22T01:45:30Z"
     }
   ]
 }
