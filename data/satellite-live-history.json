@@ -1,13 +1,9 @@
 {
-  "generatedAt": "2026-12-23T07:23:37Z",
+  "generatedAt": "2026-12-23T15:04:13Z",
   "source": "celestrak-active-tle",
   "cadenceHours": 2,
   "windowDays": 90,
   "samples": [
-    {
-      "timestamp": "2026-09-24T11:58:04Z",
-      "liveCount": 15985
-    },
     {
       "timestamp": "2026-09-24T17:01:06Z",
       "liveCount": 15985
@@ -1362,6 +1358,10 @@
     },
     {
       "timestamp": "2026-12-23T07:23:37Z",
+      "liveCount": 15739
+    },
+    {
+      "timestamp": "2026-12-23T15:04:13Z",
       "liveCount": 15739
     }
   ]
