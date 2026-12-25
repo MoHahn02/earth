@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:40:48Z",
+  "generatedAt": "2026-12-25T20:00:13Z",
   "source": "nasa-gibs-wms",
   "cadenceHours": 24,
   "width": 2048,
@@ -10,7 +10,7 @@
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "date": "2026-12-24",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-24",
-      "bytes": 242861,
+      "bytes": 536424,
       "contentType": "image/jpeg"
     },
     {
@@ -18,35 +18,27 @@
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "date": "2026-12-24",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-24",
-      "bytes": 262641,
+      "bytes": 538096,
       "contentType": "image/jpeg"
     },
     {
       "imageUrl": "assets/earth-observation/gibs-03.jpg",
-      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
-      "date": "2026-12-24",
-      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-24",
-      "bytes": 184676,
+      "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+      "date": "2026-12-23",
+      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-23",
+      "bytes": 540867,
       "contentType": "image/jpeg"
     },
     {
       "imageUrl": "assets/earth-observation/gibs-04.jpg",
-      "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
+      "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "date": "2026-12-23",
-      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-23",
-      "bytes": 540366,
+      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-23",
+      "bytes": 539658,
       "contentType": "image/jpeg"
     },
     {
       "imageUrl": "assets/earth-observation/gibs-05.jpg",
-      "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
-      "date": "2026-12-23",
-      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-23",
-      "bytes": 539313,
-      "contentType": "image/jpeg"
-    },
-    {
-      "imageUrl": "assets/earth-observation/gibs-06.jpg",
       "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
       "date": "2026-12-23",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-23",
@@ -54,7 +46,7 @@
       "contentType": "image/jpeg"
     },
     {
-      "imageUrl": "assets/earth-observation/gibs-07.jpg",
+      "imageUrl": "assets/earth-observation/gibs-06.jpg",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "date": "2026-12-22",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-22",
@@ -62,34 +54,48 @@
       "contentType": "image/jpeg"
     },
     {
-      "imageUrl": "assets/earth-observation/gibs-08.jpg",
+      "imageUrl": "assets/earth-observation/gibs-07.jpg",
       "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
       "date": "2026-12-22",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-22",
-      "bytes": 544675,
+      "bytes": 545145,
+      "contentType": "image/jpeg"
+    },
+    {
+      "imageUrl": "assets/earth-observation/gibs-08.jpg",
+      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
+      "date": "2026-12-22",
+      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-22",
+      "bytes": 521723,
       "contentType": "image/jpeg"
     },
     {
       "imageUrl": "assets/earth-observation/gibs-09.jpg",
-      "layer": "MODIS_Aqua_CorrectedReflectance_TrueColor",
-      "date": "2026-12-22",
-      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=MODIS_Aqua_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-22",
-      "bytes": 521613,
-      "contentType": "image/jpeg"
-    },
-    {
-      "imageUrl": "assets/earth-observation/gibs-10.jpg",
       "layer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor",
       "date": "2026-12-21",
       "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA20_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-21",
       "bytes": 539548,
       "contentType": "image/jpeg"
+    },
+    {
+      "imageUrl": "assets/earth-observation/gibs-10.jpg",
+      "layer": "VIIRS_NOAA21_CorrectedReflectance_TrueColor",
+      "date": "2026-12-21",
+      "sourceUrl": "https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=VIIRS_NOAA21_CorrectedReflectance_TrueColor&STYLES=&SRS=EPSG%3A4326&BBOX=-180%2C-90%2C180%2C90&WIDTH=2048&HEIGHT=1024&FORMAT=image%2Fjpeg&TRANSPARENT=FALSE&BGCOLOR=0x000000&TIME=2026-12-21",
+      "bytes": 546943,
+      "contentType": "image/jpeg"
     }
   ],
   "errors": [
+    "VIIRS_SNPP_CorrectedReflectance_TrueColor 2026-12-25: unexpected payload (image/jpeg, 12572 bytes)",
+    "VIIRS_NOAA20_CorrectedReflectance_TrueColor 2026-12-25: unexpected payload (application/vnd.ogc.se_xml, 867 bytes)",
+    "VIIRS_NOAA21_CorrectedReflectance_TrueColor 2026-12-25: unexpected payload (application/vnd.ogc.se_xml, 867 bytes)",
+    "MODIS_Aqua_CorrectedReflectance_TrueColor 2026-12-25: unexpected payload (application/vnd.ogc.se_xml, 865 bytes)",
+    "MODIS_Terra_CorrectedReflectance_TrueColor 2026-12-25: unexpected payload (application/vnd.ogc.se_xml, 866 bytes)",
     "VIIRS_SNPP_CorrectedReflectance_TrueColor 2026-12-24: unexpected payload (image/jpeg, 12572 bytes)",
-    "MODIS_Terra_CorrectedReflectance_TrueColor 2026-12-24: unexpected payload (image/jpeg, 12572 bytes)",
-    "VIIRS_SNPP_CorrectedReflectance_TrueColor 2026-12-23: unexpected payload (image/jpeg, 12572 bytes)",
+    "MODIS_Aqua_CorrectedReflectance_TrueColor 2026-12-24: unexpected payload (application/vnd.ogc.se_xml, 865 bytes)",
+    "MODIS_Terra_CorrectedReflectance_TrueColor 2026-12-24: unexpected payload (application/vnd.ogc.se_xml, 866 bytes)",
+    "VIIRS_SNPP_CorrectedReflectance_TrueColor 2026-12-23: unexpected payload (application/vnd.ogc.se_xml, 865 bytes)",
     "MODIS_Terra_CorrectedReflectance_TrueColor 2026-12-23: unexpected payload (image/jpeg, 12572 bytes)",
     "VIIRS_SNPP_CorrectedReflectance_TrueColor 2026-12-22: unexpected payload (image/jpeg, 12572 bytes)",
     "MODIS_Terra_CorrectedReflectance_TrueColor 2026-12-22: unexpected payload (image/jpeg, 12572 bytes)",
