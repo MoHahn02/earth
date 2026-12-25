@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T00:23:46Z",
+  "generatedAt": "2026-12-25T14:20:26Z",
   "source": "launch-worker:observed-db",
   "launches": [
     {
@@ -146,7 +146,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/c277ebf9-3ce3-49d6-b212-2f350a2b89ee/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
@@ -169,7 +169,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/27/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/602dd99f-c8da-43cb-b984-424ce57a50de/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-19T18:54:45Z"
     },
     {
@@ -192,7 +192,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/32/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/de3d5d91-f115-4a86-b923-203a91a08735/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-20T00:32:27Z"
     },
     {
@@ -215,7 +215,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/542a51bb-2351-48b9-98c5-9db130fb4c29/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-20T16:08:35Z"
     },
     {
@@ -238,7 +238,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5276b922-e440-466b-9b19-5851a2d67e75/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-22T01:45:30Z"
     },
     {
@@ -261,7 +261,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://www.arianespace.com/folders/flight-va272-metop-sgb1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/22e117bf-041c-49d5-9d09-7b180036e143/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-09-19T08:50:56Z",
       "previousNets": [
         "2026-11-30T00:00:00Z",
@@ -299,7 +299,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/d3bd7fb2-fac6-49fc-ae52-cee07d2fde67/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-09-19T08:50:56Z",
       "previousNets": [
         "2026-11-30T00:00:00Z",
@@ -330,7 +330,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/e59ff9a4-f72f-4841-8546-3c94346ecdba/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-09-26T16:35:46Z",
       "previousNets": [
         "2026-10-31T00:00:00Z",
@@ -361,7 +361,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/1/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/edede59d-b2c5-4596-8f5a-78230d7aca4b/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-24T06:50:16Z"
     },
     {
@@ -384,7 +384,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/56ca6058-7ccc-4ec0-b1b0-fb49f3bfee49/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-10-20T13:02:27Z",
       "previousNets": [
         "2026-11-05T22:34:00Z",
@@ -417,7 +417,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0d6ad64c-3aed-4041-b095-e1d951bc6d29/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-06-24T12:08:06Z",
       "previousNets": [
         "2026-08-15T00:00:00Z"
@@ -446,7 +446,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/7149bbf6-bf27-4115-bb19-8c7c7b93fad9/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
@@ -469,7 +469,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/program/5/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/07e945c1-2ec6-4d29-a500-1afbe920440f/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-09-28T20:36:42Z",
       "previousNets": [
         "2026-12-31T00:00:00Z"
@@ -499,7 +499,7 @@
       "statusDescription": "Awaiting official confirmation - current date is known with some certainty.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/2827cda3-4066-4607-a3f5-2baac564cafd/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-17T20:01:14Z",
       "previousNets": [
         "2026-12-28T20:00:00Z"
@@ -528,7 +528,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/21561fba-dc41-41b3-9d18-e13339fc3396/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-18T15:37:47Z"
     },
     {
@@ -551,7 +551,7 @@
       "livestreamUrl": "https://www.youtube.com/watch?v=MZD8P9Wz-BY",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-19",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/935c53f8-218c-425f-9644-6d083e9aa2fc/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-09T01:28:24Z",
       "previousNets": [
         "2026-12-21T20:30:00Z",
@@ -1459,7 +1459,7 @@
       "statusDescription": "Current date is a placeholder or rough estimation based on unreliable or interpreted sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/82949491-5117-4e7c-8d48-10304d2868ca/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/82949491-5117-4e7c-8d48-10304d2868ca/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-22T21:05:46Z",
       "preflightCheckedAt": null,
       "preflightStatus": "",
@@ -1490,7 +1490,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.spacex.com/launches/ussf494",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/0825dab9-0f0f-4855-818e-3e88038d5799/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-18T15:37:47Z",
       "livestreamUrl": "https://www.youtube.com/watch?v=uIQvVStUl_k",
       "previousNets": [
@@ -1521,7 +1521,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://www.youtube.com/watch?v=Y4-I-_FLO8w",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/912a8aee-8fc2-47b4-81a5-040fa0e0a36f/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-11-23T14:07:22Z",
       "previousNets": [
         "2026-12-31T00:00:00Z",
@@ -1556,7 +1556,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/5aa3575e-f3ff-48ec-969f-e7e4c669f866/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-11-25T23:28:35Z",
       "previousNets": [
         "2026-12-31T00:00:00Z",
@@ -1588,7 +1588,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/fa12ae06-9a43-447b-836b-977e5a3fdc97/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-18T08:53:08Z",
       "previousNets": [
         "2026-12-27T00:00:00Z"
@@ -1615,10 +1615,10 @@
       "statusName": "Go for Launch",
       "statusAbbrev": "Go",
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
-      "livestreamUrl": "https://www.youtube.com/watch?v=z9uME3O2xHk",
+      "livestreamUrl": "https://www.youtube.com/watch?v=usLQWdGPMII",
       "sourceUrl": "https://www.spacex.com/launches/sl-15-21",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/3cdb9dee-b5cb-406c-bbd1-06a219930fb7/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-10-19T20:10:12Z",
       "outcome": "",
       "previousNets": [
@@ -1658,7 +1658,7 @@
       "statusDescription": "Current T-0 confirmed by official or reliable sources.",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/517a5db1-26e7-499c-9b1b-67a81d88e7bd/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-17T20:01:14Z",
       "previousNets": [
         "2026-12-26T10:00:00Z"
@@ -1687,7 +1687,7 @@
       "statusDescription": "The launch vehicle successfully inserted its payload(s) into the target orbit(s).",
       "sourceUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
       "apiUrl": "https://ll.thespacedevs.com/2.2.0/launch/113d7d42-1e9d-4431-87a7-ccdf61580f4e/",
-      "updatedAt": "2026-12-25T00:23:46Z",
+      "updatedAt": "2026-12-25T14:20:26Z",
       "firstSeenAt": "2026-12-17T20:01:14Z",
       "previousNets": [
         "2026-12-24T14:25:00Z"
