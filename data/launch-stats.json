@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-27T18:03:41Z",
+  "generatedAt": "2026-12-28T02:07:48Z",
   "source": "launch-db",
   "timezone": "Europe/Berlin",
   "week": {
-    "current": 10,
-    "previous": 8,
-    "delta": 2
+    "current": 0,
+    "previous": 10,
+    "delta": -10
   },
   "month": {
     "current": 28,
