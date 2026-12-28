@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-28T02:07:48Z",
+  "generatedAt": "2026-12-28T20:23:16Z",
   "source": "launch-db",
   "timezone": "Europe/Berlin",
   "week": {
-    "current": 0,
+    "current": 1,
     "previous": 10,
-    "delta": -10
+    "delta": -9
   },
   "month": {
-    "current": 28,
+    "current": 29,
     "previous": 26,
-    "delta": 2
+    "delta": 3
   },
   "year": {
-    "current": 306,
+    "current": 307,
     "previous": 329,
-    "delta": -23
+    "delta": -22
   },
   "historicalSuccessfulLaunchesByYear": {
     "2025": 329
