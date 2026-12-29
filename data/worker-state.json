@@ -1,18 +1,18 @@
 {
-  "lastFeedRefreshAt": "2026-12-29T10:54:32Z",
-  "lastCheckRunAt": "2026-12-29T10:54:32Z",
+  "lastFeedRefreshAt": "2026-12-29T18:34:39Z",
+  "lastCheckRunAt": "2026-12-29T18:34:39Z",
   "lastSatelliteRefreshAt": "2026-12-29T10:54:32Z",
   "pendingChecks": [
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "phase": "preflight",
-      "dueAt": "2026-12-30T01:05:00Z",
+      "dueAt": "2026-12-30T01:13:11Z",
       "overdue": false
     },
     {
       "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
       "phase": "postflight",
-      "dueAt": "2026-12-30T01:50:00Z",
+      "dueAt": "2026-12-30T01:58:11Z",
       "overdue": false
     },
     {
@@ -538,8 +538,10 @@
       "overdue": false
     }
   ],
-  "lastErrors": [],
-  "lastIssOemRefreshAt": "2026-12-29T10:54:32Z",
+  "lastErrors": [
+    "satellite refresh failed: HTTP Error 500: Internal Server Error"
+  ],
+  "lastIssOemRefreshAt": "2026-12-29T18:34:39Z",
   "lastSatelliteProfileRefreshAt": "2026-12-29T03:08:23Z",
   "lastEarthObservationRefreshAt": "2026-12-29T03:08:23Z"
 }
