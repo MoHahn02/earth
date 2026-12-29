@@ -1,20 +1,8 @@
 {
-  "lastFeedRefreshAt": "2026-12-29T18:34:39Z",
-  "lastCheckRunAt": "2026-12-29T18:34:39Z",
-  "lastSatelliteRefreshAt": "2026-12-29T10:54:32Z",
+  "lastFeedRefreshAt": "2026-12-29T23:55:07Z",
+  "lastCheckRunAt": "2026-12-29T23:55:07Z",
+  "lastSatelliteRefreshAt": "2026-12-29T23:55:07Z",
   "pendingChecks": [
-    {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "phase": "preflight",
-      "dueAt": "2026-12-30T01:13:11Z",
-      "overdue": false
-    },
-    {
-      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
-      "phase": "postflight",
-      "dueAt": "2026-12-30T01:58:11Z",
-      "overdue": false
-    },
     {
       "id": "0196fba7-dd6c-4ba0-bf71-e1460930ffde",
       "phase": "preflight",
@@ -256,6 +244,18 @@
       "overdue": false
     },
     {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "phase": "preflight",
+      "dueAt": "2027-01-12T18:05:00Z",
+      "overdue": false
+    },
+    {
+      "id": "cde8d0ac-6b26-4da7-8c96-58666b0ab26d",
+      "phase": "postflight",
+      "dueAt": "2027-01-12T18:50:00Z",
+      "overdue": false
+    },
+    {
       "id": "2827cda3-4066-4607-a3f5-2baac564cafd",
       "phase": "preflight",
       "dueAt": "2027-01-16T13:45:00Z",
@@ -295,6 +295,12 @@
       "id": "0d6ad64c-3aed-4041-b095-e1d951bc6d29",
       "phase": "postflight",
       "dueAt": "2027-01-29T00:30:00Z",
+      "overdue": false
+    },
+    {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "phase": "preflight",
+      "dueAt": "2027-01-30T23:45:00Z",
       "overdue": false
     },
     {
@@ -355,6 +361,12 @@
       "id": "edede59d-b2c5-4596-8f5a-78230d7aca4b",
       "phase": "preflight",
       "dueAt": "2027-01-30T23:45:00Z",
+      "overdue": false
+    },
+    {
+      "id": "0825dab9-0f0f-4855-818e-3e88038d5799",
+      "phase": "postflight",
+      "dueAt": "2027-01-31T00:30:00Z",
       "overdue": false
     },
     {
@@ -538,10 +550,8 @@
       "overdue": false
     }
   ],
-  "lastErrors": [
-    "satellite refresh failed: HTTP Error 500: Internal Server Error"
-  ],
-  "lastIssOemRefreshAt": "2026-12-29T18:34:39Z",
+  "lastErrors": [],
+  "lastIssOemRefreshAt": "2026-12-29T23:55:07Z",
   "lastSatelliteProfileRefreshAt": "2026-12-29T03:08:23Z",
   "lastEarthObservationRefreshAt": "2026-12-29T03:08:23Z"
 }
